@@ -1,0 +1,38 @@
+{
+  "name": "sales-automation-system",
+  "version": "1.0.0",
+  "description": "Product-grade Sales Automation Workflow System",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node test.js",
+    "check": "node test.js",
+    "logs": "tail -f logs/combined.log",
+    "logs:error": "tail -f logs/error.log"
+  },
+  "keywords": [
+    "automation",
+    "sales",
+    "google-sheets",
+    "line",
+    "chatgpt",
+    "gmail"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "googleapis": "^131.0.0",
+    "openai": "^4.24.1",
+    "axios": "^1.6.5",
+    "nodemailer": "^6.9.8",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "node-cron": "^3.0.3",
+    "date-fns": "^3.0.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
